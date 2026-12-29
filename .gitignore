@@ -6,9 +6,9 @@ __pycache__/
 venv/
 
 # Training artifacts
-outputs/
-hf_outputs/
-checkpoints/
+# outputs/
+# hf_outputs/
+# checkpoints/
 wandb/
 runs/
 
